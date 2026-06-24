@@ -1,0 +1,21 @@
+REAL-WORLD DATA PROJECT – RETAIL SALES ANALYSIS
+Objective
+Analyze retail sales data and predict future sales using machine learning.
+Tools Used
+Python
+Pandas
+Matplotlib
+Scikit-Learn
+Steps
+1. Data Collection
+2. Statistical Analysis
+3. Correlation Analysis
+4. Sales Trend Visualization
+5. Machine Learning Prediction
+Findings
+• Sales increase with advertising spending.
+• More customers lead to higher sales.
+• Positive correlation exists between advertising and revenue.
+• Future sales can be predicted using Linear Regression.
+Conclusion
+Data science techniques can help retailers make informed business decisions and forecast future sales.
